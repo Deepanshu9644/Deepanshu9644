@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Deepanshu Kumar
 
-**Backend-focused Full Stack Developer** from India | B.Tech CSE '26 (CGPA 8.2) | Java, Spring Boot, Node.js, TypeScript
+**Full Stack Developer** from India | B.Tech CSE '26 (CGPA 8.2) | Java, React, Javascript, Node.js, TypeScript, SpringBoot, MySQL, Postgresql
 
 ## About Me
 
